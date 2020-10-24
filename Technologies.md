@@ -2,11 +2,11 @@
 We use the following technologies in this project. This page is for reference:
 
 ## Client side
-- Javascript(ES6)
+- Javascript([ES6](http://es6-features.org/))
 - [Pug js](https://pugjs.org/api/getting-started.html)
 
 ## Server side
-- Javascript(ES6)
+- Javascript([ES6](http://es6-features.org/)). There are possible future plans to move to [Typescript](https://www.typescriptlang.org).
 - [Express js](https://expressjs.com/)
 
 ## Testing
