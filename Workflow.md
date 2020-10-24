@@ -13,6 +13,6 @@ Once the code has been approved then you may merge into master.After that is com
 
 At the end of the 2 weeks we can create and publish a Release, please include all the descriptions from tickets in the "Done" column in the Release notes.(Please use semantic versioning).
 
-When the Release is publish the github actions CD will automatically deploy to Heroku.
+When the Release is published, then the github actions CD will automatically deploy to Heroku.
 
 When a Release is deployed then we move all the tickets in the "Done" column into the "Released" column and repeat the process for the next 2 weeks.
