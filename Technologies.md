@@ -16,6 +16,9 @@ We use the following technologies in this project. This page is for reference:
 - [RollUp](https://rollupjs.org/guide/en/)
 - [Babel](https://babeljs.io/)
 
+## Linting
+- [Prettier](https://prettier.io/)
+
 ## CI/CD
 
 - [Docker](https://www.docker.com/)
