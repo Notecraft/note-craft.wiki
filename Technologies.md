@@ -6,8 +6,9 @@ We use the following technologies in this project. This page is for reference:
 - [Pug js](https://pugjs.org/api/getting-started.html)
 
 ## Server side
-- Javascript([ES6](http://es6-features.org/)). There are possible future plans to move to [Typescript](https://www.typescriptlang.org).
+- [Typescript](https://www.typescriptlang.org).
 - [Express js](https://expressjs.com/)
+- [Overnight js](https://github.com/seanpmaxwell/overnight/#readme)
 
 ## Testing
 - [Jest](https://jestjs.io/)
