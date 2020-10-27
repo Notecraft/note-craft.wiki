@@ -2,6 +2,8 @@
 
 [Project board](https://github.com/Notecraft/note-craft/projects/1)
 
+Suggest we move over to a [Gitflow](https://datasift.github.io/gitflow/IntroducingGitFlow.html) inspired workflow.(To be discussed)
+
 Any new feature ideas or bug fixes get added as a note in the Backlog column of the project.
 
 Once every 2 weeks we will meet over online to discuss items in the Backlog.
